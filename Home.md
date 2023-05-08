@@ -1,0 +1,13 @@
+Albus Protocol, or Albus, provides a Web3 identity management solution for blockchain-based businesses that enables them to be assured of who their users are, without access to their personal data. This opens up vast business opportunities in decentralized finance (DeFi) and other areas of the crypto space, from bringing institutional money on-chain to unlocking the potential of real-world asset tokenisation.
+
+Albus addresses the problem of compliance and user privacy by implementing a unique combination of Self–Sovereign Identity (SSI) principles, Zero-Knowledge Proofs (ZKPs), and secret sharing cryptography.
+
+Albus takes a two-dimensional approach to ensuring that transactions on public blockchains comply with KYC/AML regulations. This approach relies on Self–Sovereign Identity principles to give users control over the data they use to prove who they are, and on Zero-Knowledge Proofs to keep user data private. On the one hand, it allows Web3 users with pre-existing non-custodial wallets to obtain Verifiable Credentials and prove claims contained in them. On the other hand, it allows Web3 projects to verify these claims. Albus also employs secret sharing cryptography and introduces the role of a Trustee for ultimate compliance with KYC/AML regulations. In the long term, users will also be able to create new non-custodial wallets through Albus, offering even stronger assurance of KYC/AML compliance.
+
+Albus Protocol can be leveraged by any Web3 project that needs reliable compliance verification, whether it’s a monetary project, such as a DeFi protocol, or a non-monetary one, for example a metaverse.
+
+In the case of DeFi, Albus equips the protocols with a capability to verify that their users comply with the policies they set for the specific transactions the users want to conduct. On the user side, Albus allows such a user to prove compliance, while keeping their personal data private throughout the verification process. Users receive a Compliance Certificate that makes them eligible to conduct this specific type of transaction with this specific DeFi protocol. This certificate has a limited validity period set by the DeFi protocol, which forces the user to update the information they provide when the certificate expires. This ultimately results in enhanced efficiency and compliance for DeFi transactions.
+
+Albus Protocol is designed as a blockchain-agnostic solution, meaning it can be deployed on any public blockchain, regardless of whether it's EVM-compatible. Originally, it was deployed on Solana.
+
+The architecture of Albus has been designed to guarantee service continuity, even beyond the lifespan of the initial company that coded and deployed the Protocol.
