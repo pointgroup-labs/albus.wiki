@@ -1,6 +1,11 @@
 ![Albus logo](https://github.com/mfactory-lab/albus/blob/main/docs/assets/albus-logo.png)
 
-- [Introduction](https://github.com/mfactory-lab/albus/wiki)
+- [What is Albus Protocol?](https://github.com/mfactory-lab/albus/wiki#what-is-albus-protocol)
+  - [Problem](https://github.com/mfactory-lab/albus/wiki#problem)
+  - [Solution](https://github.com/mfactory-lab/albus/wiki#solution)
+  - [Example](https://github.com/mfactory-lab/albus/wiki#example)
+  - [Benefits](https://github.com/mfactory-lab/albus/wiki#benefits)
+  - [Use cases](https://github.com/mfactory-lab/albus/wiki#use-cases)
 - [Architecture](https://github.com/mfactory-lab/albus/wiki/architecture)
 - [User workflows](https://github.com/mfactory-lab/albus/wiki/user-workflows)
   - [Business user workflow](https://github.com/mfactory-lab/albus/wiki/user-workflows#business-user-workflow)
